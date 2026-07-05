@@ -8,6 +8,8 @@ The concept explores an AI-driven retention platform that helps subscription-bas
 
 - [Week 2-3: Digital Innovation Project Development](docs/Baghel_MIS-573-Week2-3-Digital-Innovation-Project-Development-final.docx)
 - [Week 5-6: Digital Innovation Project / Schedule Management](docs/Baghel_MIS-573-Week5-6-Digital-Innovation-Project-final.docx)
+- [Presentation deck](artifacts/Baghel_MIS573_StreamConnect_AI_Presentation.pptx)
+- [Presentation video](artifacts/Baghel_MIS573_StreamConnect_AI_Presentation.mp4)
 
 ## Skills Demonstrated
 
